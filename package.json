@@ -1,0 +1,20 @@
+{
+    "name": "comic-scraper",
+    "version": "1.0.0",
+    "description": "Script to scrape last 10 pages of comics using caching and delays",
+    "main": "index.js",
+    "type": "commonjs",
+    "scripts": {
+      "start": "node index.js"
+    },
+    "keywords": ["comic", "scraper", "web-scraping"],
+    "author": "Aleksandra",
+    "license": "ISC",
+    "dependencies": {
+      "axios": "^1.7.0",
+      "cheerio": "^1.0.0-rc.12",
+      "node-cache": "^5.1.2",
+      "delay": "^5.0.0"
+    }
+  }
+  
